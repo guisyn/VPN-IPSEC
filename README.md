@@ -303,7 +303,7 @@ O que estas imagens provam: a PSK é a mesma nos dois lados, cada roteador apont
 
 PC0 pingando `192.168.2.1` (a interface LAN do R2): a primeira rodada falha por completo e a segunda responde após dois timeouts.
 
-![Ping PC0 com negociação](https://github.com/guisyn/VPN-IPSEC/blob/main/IPCONFIG_ISP.webp)
+![Ping PC0 com negociação](https://github.com/guisyn/VPN-IPSEC/blob/main/PING.webp)
 
 Os timeouts iniciais **não são um erro**: o primeiro pacote casa com a ACL, não há SA, e o roteador o descarta enquanto roda a Fase 1 e a Fase 2. Quando as SAs existem, os pings seguintes passam cifrados.
 
