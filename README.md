@@ -60,7 +60,7 @@ ISP:
 ![Endereçamento ISP](https://github.com/guisyn/VPN-IPSEC/blob/main/IPCONFIG_ISP.html)
 
 R2:
-![Endereçamento R2](images/04-enderecamento-r2.png)
+![Endereçamento R2](https://github.com/guisyn/VPN-IPSEC/blob/main/IPCONFIG_R2.webp)
 
 ---
 
@@ -288,10 +288,10 @@ Mesma política ISAKMP e mesmo transform-set. Mudam só:
 ### 4.5 Configuração lado a lado
 
 R1:
-![Configuração crypto do R1](images/05-crypto-r1.png)
+![Configuração crypto do R1](https://github.com/guisyn/VPN-IPSEC/blob/main/CRYPTOCONFIG_R1.webp)
 
 R2:
-![Configuração crypto do R2](images/06-crypto-r2.png)
+![Configuração crypto do R2](https://github.com/guisyn/VPN-IPSEC/blob/main/CRYPTOCONFIG_R2.webp)
 
 O que estas imagens provam: a PSK é a mesma nos dois lados, cada roteador aponta para o peer correto, o transform-set é igual, e as ACLs estão **espelhadas**. No R1, a ACL já mostra `(3 match(es))`, ou seja, houve tráfego interessante.
 
@@ -309,7 +309,7 @@ Os timeouts iniciais **não são um erro**: o primeiro pacote casa com a ACL, n�
 
 ### 5.2 Ping e tracert PC1 → PC0
 
-![Ping e tracert do PC1](images/08-ping-tracert-pc1.png)
+![Ping e tracert do PC1](https://github.com/guisyn/VPN-IPSEC/blob/main/TRACEROUTE.webp)
 
 - **4/4 respostas, 0% de perda**, entre `192.168.2.2` e `192.168.1.2`.
 - **TTL = 126:** o pacote de resposta sai do PC0 com TTL 128 e passa por R1 e R2, perdendo 1 em cada. O ISP **não decrementa o TTL interno** porque o pacote original está cifrado dentro do ESP.
