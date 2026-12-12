@@ -54,7 +54,7 @@ O **ISP não tem rotas** para as redes `192.168.x.x`. Isso é proposital: se o p
 ### Evidência do endereçamento
 
 R1:
-![Endereçamento R1](images/02-enderecamento-r1.png)
+![Endereçamento R1](https://github.com/guisyn/VPN-IPSEC/blob/main/CRYPTOCONFIG_R1.webp)
 
 ISP:
 ![Endereçamento ISP](images/03-enderecamento-isp.png)
