@@ -2,7 +2,7 @@
 
 Laboratório prático de uma **VPN IPsec site-to-site** entre duas filiais, ligadas por um "ISP" que não conhece as redes internas. O README também funciona como uma **aula de IPsec**: antes da configuração, explico o que acontece em cada fase, e depois mostro as evidências do laboratório funcionando.
 
-![Topologia do laboratório](images/01-topologia.png)
+![Topologia do laboratório](Downloads/TOPOLOGIA_VPNIPSEC.webp)
 
 ## Sumário
 
