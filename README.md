@@ -57,7 +57,7 @@ R1:
 ![Endereçamento R1](https://github.com/guisyn/VPN-IPSEC/blob/main/CRYPTOCONFIG_R1.webp)
 
 ISP:
-![Endereçamento ISP](images/03-enderecamento-isp.png)
+![Endereçamento ISP](IPCONFIG_ISP.html)
 
 R2:
 ![Endereçamento R2](images/04-enderecamento-r2.png)
